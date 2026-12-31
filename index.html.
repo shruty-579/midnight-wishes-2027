@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+  
+<html lang="en">
+  
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Midnight Wishes 2027</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+  
+<body>
+  <div id="stars"></div>
+    <main class="welcome">
+      <canvas id="fireworksCanvas"></canvas>
+        <p class="small-title">A NEW BEGINNING</p>
+
+        <h1>HAPPY NEW YEAR</h1>
+        <h2>2027</h2>
+
+        <p class="subtitle">
+           A new year, a fresh beginning,
+    and countless beautiful moments waiting ahead.
+            
+        </p>
+
+        <div class="name-box">
+            <input
+                type="text"
+                id="visitorName"
+                placeholder="Enter your name"
+            >
+            <button id="openButton">
+                Open Your Surprise ✨
+            </button>
+        </div>
+
+        <section id="greeting" hidden>
+            <h2 id="greetingTitle"></h2>
+            <p id="greetingMessage"></p>
+          <section id="greeting" hidden>
+    <h2 id="greetingTitle"></h2>
+    <p id="greetingMessage"></p>
+          </section>
+        </section>
+
+        <p class="footer">Made with warm wishes ❤️</p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
