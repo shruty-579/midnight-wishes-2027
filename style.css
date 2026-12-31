@@ -1,0 +1,264 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: #080808;
+    color: #ffffff;
+    font-family: Georgia, serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.welc
+/* FLOATING GOLDEN STARS */
+
+#stars {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.star {
+    position: absolute;
+    color: #d6a83e;
+    animation: floatStar lin
+  ;subtitle {
+    max-width: 400px;
+    margin: 0 auto 30px;
+    line-height: 1.8;
+    color: #d9b5b5;
+    }ear infinite;
+    opacity: 0;
+}
+
+@keyframes floatStar {
+    0% {
+        transform: translateY(100vh) rotate(0deg);
+        opacity: 0;
+    }
+
+    15% {
+        opacity: 0.8;
+    }
+
+    85% {
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: translateY(-20px) rotate(180deg);
+        opacity: 0;
+    }
+}
+ome {
+    width: 100%;
+    max-width: 650px;
+    text-align: center;
+    padding: 40px 20px;
+    border: 1px solid #9b1825;
+    border-radius: 18px;
+    background: linear-gradient(
+        145deg,
+        #17090c,
+        #080808 65%
+    );
+    box-shadow: 0 0 35px #650d1833;
+}
+
+.small-title {
+    color: #d5aa45;
+    letter-spacing: 5px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    color: #f5e4c0;
+    font-size: clamp(25px, 7vw, 43px);
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+h2 {
+    color: #d6a83e;
+    font-size: 65px;
+    margin-bottom: 20px;
+}
+
+.subtitle {
+    color: #d9b5b5;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.name-box {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 350px;
+    margin: auto;
+}
+
+input {
+    padding: 14px;
+    border: 1px solid #b48b39;
+    border-radius: 8px;
+    background: #120d0e;
+    color: white;
+    font-size: 16px;
+    outline: none;
+}
+
+button {
+    padding: 14px;
+    background: #941b29;
+    color: #ffffff;
+    border: 1px solid #d6a83e;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+#greeting {
+    margin-top: 35px;
+    padding: 25px 10px;
+    border-top: 1px solid #b48b39;
+}
+
+#greeting h2 {
+    font-size: 30px;
+}
+
+#greeting p {
+    color: #f0dada;
+    line-height: 1.7;
+}
+
+.footer {
+    color: #b99b65;
+    font-size: 13px;
+    margin-top: 35px;
+}
+
+/* Animated midnight background */
+
+body {
+    overflow-x: hidden;
+    position: relative;
+    background:
+        radial-gradient(circle at 20% 20%, #391019 0%, transparent 35%),
+        radial-gradient(circle at 80% 80%, #29150b 0%, transparent 35%),
+        #080808;
+}
+
+body::before {
+    content: "✦     ·       ✧       ·     ✦";
+    position: fixed;
+    top: 10%;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    color: #d6a83e;
+    font-size: 24px;
+    letter-spacing: 25px;
+    opacity: 0.7;
+    animation: twinkle 3s infinite alternate;
+    pointer-events: none;
+}
+
+@keyframes twinkle {
+    from { opacity: 0.2; }
+    to { opacity: 0.9; }
+}
+
+/* Fireworks canvas */
+
+#fireworksCanvas {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 5;
+}
+
+.welcome {
+    position: relative;
+    z-index: 2;
+}
+
+#greeting {
+    animation: reveal 0.8s ease;
+}
+
+@keyframes reveal {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* GOLDEN GREETING DETAILS */
+
+.gold-line {
+    width: 90px;
+    height: 2px;
+    background: linear-gradient(
+        to right,
+        transparent,
+        #d6a83e,
+        transparent
+    );
+    margin: 20px auto;
+    animation: lineReveal 1.2s ease;
+}
+
+.closing-wish {
+    color: #d6a83e;
+    font-size: 14px;
+    margin-top: 25px;
+    letter-spacing: 1px;
+    animation: reveal 1.5s ease;
+}
+
+@keyframes lineReveal {
+    from {
+        width: 0;
+        opacity: 0;
+    }
+    to {
+        width: 90px;
+        opacity: 1;
+    }
+}
+
+/* Keep fireworks behind the greeting text */
+#fireworksCanvas {
+    z-index: 1;
+}
+
+#stars {
+    z-index: 0;
+}
+.subtitle {
+    max-width: 400px;
+    margin: 0 auto 30px;
+    line-height: 1.8;
+    color: #d9b5b5;
+}
